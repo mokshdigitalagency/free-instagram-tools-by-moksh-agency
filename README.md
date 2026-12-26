@@ -14,7 +14,7 @@ Everything is plain HTML/CSS/JavaScript — no backend, no tracking of what you 
 
 Made by [Moksh Digital Agency](https://mokshagency.in/) — social media marketing, Meta ads and Google growth for businesses across India & worldwide.
 
-Licensed under the [MIT License](LICENSE) — free to use, copy and modify.
+Licensed under the [MIT License](../LICENSE) — free to use, copy and modify.
 
 ## Tool pages (SEO)
 - Hub: https://mokshagency.in/tools/
@@ -26,12 +26,4 @@ Licensed under the [MIT License](LICENSE) — free to use, copy and modify.
 
 On the live website these tools are linked from the header **Free Tools** menu on every page (desktop dropdown + mobile menu), each opening its own page above.
 
-## Repository structure
-- `index.html` — tools hub page
-- `poster-maker/index.html` — Free Poster Maker by Moksh Agency
-- `whatsapp-link-generator/index.html` — WhatsApp Link Generator by Moksh Agency
-- `instagram-bio-generator/index.html` — Instagram Bio Generator by Moksh Agency
-- `caption-generator/index.html` — Caption + Hashtag Generator by Moksh Agency
-- `reel-hook-generator/index.html` — Reel Hook Generator by Moksh Agency
-
-Keywords: instagram tools, poster maker, whatsapp link generator, instagram bio generator, caption generator, hashtag generator, reel hook generator, social media tools, free tools.
+- **Free QR Code Generator by Moksh Agency** — https://mokshagency.in/tools/qr-code-generator/ (link/text daalo, colour/frame/center logo-text customize karke QR PNG download)
